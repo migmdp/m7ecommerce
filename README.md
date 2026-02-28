@@ -1,7 +1,7 @@
 # TechStore (m7final)
 
 ## Repositorio
-- **GitHub:** <PENDING_PUBLIC_REPO_URL>
+- **GitHub:** (https://github.com/migmdp/m7ecommerce)
 
 ## Ejecución local
 
@@ -60,4 +60,4 @@ Abrir en el navegador:
 
 ## Credenciales de prueba
 - **ADMIN:** admin/123456
-- **CLIENT:** rsk777/123456
+- **CLIENT:** josefina/123456
